@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Discover Brač</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" href="images/favicon.PNG" type="image/png">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="Discover Brač logo" style="height:48px; width:auto;"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="local-attractions.html">Local Attractions</a>
+                    <ul class="dropdown">
+                        <li><a href="local-attractions.html#zlatni-rat">Zlatni Rat</a></li>
+                        <li><a href="local-attractions.html#vidova-gora">Vidova Gora</a></li>
+                        <li><a href="local-attractions.html#blaca-monastery">Blaca Monastery</a></li>
+                        <li><a href="local-attractions.html#pucisca-stonemasonery">Pucisca Stonemasonery</a></li>
+                        <li><a href="local-attractions.html#dragon-cave">Dragon Cave</a></li>
+                    </ul>
+                </li>
+                <li><a href="activities.html">Activities</a>
+                     <ul class="dropdown">
+                        <li><a href="activities.html#cycling">Cycling</a></li>
+                        <li><a href="activities.html#water-sports">Water Sports</a></li>
+                        <li><a href="activities.html#island-adventure">Island Adventure</a></li>
+                        <li><a href="activities.html#culinary">Culinary</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contact-hero">
+            <div class="hero-content">
+                <h1>Contact Us</h1>
+            </div>
+        </section>
+
+        <section id="contact-form">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <p>We're here to help you plan your perfect Brač experience. Get in touch with us for any questions or bookings.</p>
+                
+                <div class="contact-content">
+                    <form id="contactForm" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" name="honeypot" style="display:none">
+                        </div>
+
+                        <button type="submit" class="submit-button">Submit form</button>
+                    </form>
+
+                    <div class="contact-info">
+                        <h3>Contact Information:</h3>
+                        <p><i class="fas fa-envelope"></i> Email: info@discoverbrac.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Location: Supetar, Brač Island</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <span class="scrolling-email"><span>info@discoverbrac.com</span></span>
+
+    <footer>
+        <div class="footer-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="local-attractions.html">Local Attractions</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            </ul>
+        </div>
+        <div class="project-info">
+            <div class="authors">
+                <h4>Autori projekta:</h4>
+                <p>Marin Miko Plastić, Patrik Crnčić, Dorian Jambrec, Luka Dražetić</p>
+            </div>
+            <div class="submission-date">
+                <p>Datum predaje: 7.6.2025.</p>
+            </div>
+            <div class="course-info">
+                <img src="images/foi-logo.png" alt="FOI Logo">
+                <p>Napredna sučelja web aplikacija</p>
+            </div>
+        </div>
+        <p>&copy; 2025 Discover Brač</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html> 

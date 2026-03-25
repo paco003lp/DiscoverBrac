@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Brač</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" href="images/favicon.PNG" type="image/png">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="Discover Brač logo" style="height:48px; width:auto;"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="local-attractions.html">Local Attractions</a>
+                    <ul class="dropdown">
+                        <li><a href="local-attractions.html#zlatni-rat">Zlatni Rat</a></li>
+                        <li><a href="local-attractions.html#vidova-gora">Vidova Gora</a></li>
+                        <li><a href="local-attractions.html#blaca-monastery">Blaca Monastery</a></li>
+                        <li><a href="local-attractions.html#pucisca-stonemasonery">Pucisca Stonemasonery</a></li>
+                        <li><a href="local-attractions.html#dragon-cave">Dragon Cave</a></li>
+                    </ul>
+                </li>
+                <li><a href="activities.html">Activities</a>
+                     <ul class="dropdown">
+                        <li><a href="activities.html#cycling">Cycling</a></li>
+                        <li><a href="activities.html#water-sports">Water Sports</a></li>
+                        <li><a href="activities.html#island-adventure">Island Adventure</a></li>
+                        <li><a href="activities.html#culinary">Culinary</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-slideshow">
+                <img src="images/hero section/home1.jpeg" alt="Brač Hero Image 1">
+                <img src="images/hero section/home2.png" alt="Brač Hero Image 2">
+                <img src="images/hero section/home3.jpeg" alt="Brač Hero Image 3">
+                <img src="images/hero section/home4.jpeg" alt="Brač Hero Image 4">
+            </div>
+            <div class="slide-arrow prev">
+                <i class="fas fa-chevron-left"></i>
+            </div>
+            <div class="slide-arrow next">
+                <i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="hero-content-wrapper">
+                <div class="hero-content active">
+                    <h1>Where Nature Meets History</h1>
+                    <h2>Discover, Experience, Enjoy Brač</h2>
+                </div>
+                <div class="hero-content">
+                    <h1>Your Gateway to Adriatic Paradise</h1>
+                    <h2>From Beaches to Peaks</h2>
+                </div>
+                <div class="hero-content">
+                    <h1>Timeless Stone, Endless Sea</h1>
+                    <h2>Experience Brač's Rich Heritage</h2>
+                </div>
+                <div class="hero-content">
+                    <h1>Find Your Escape</h1>
+                    <h2>Explore Brač's Hidden Gems</h2>
+                </div>
+            </div>
+        </section>
+
+        <section id="intro">
+            <div>
+                <h2>Welcome to Brač</h2>
+                <p>Discover the magic of Brač, the largest island in central Dalmatia. With its stunning beaches, rich history, and authentic Mediterranean charm, Brač offers unforgettable experiences for every traveler.</p>
+                <p>From the famous Zlatni Rat beach to the ancient stone quarries, from the highest peak of the Adriatic islands to the crystal-clear waters, Brač is a true paradise waiting to be explored.</p>
+                <a href="about.html" class="cta-button">Learn More</a>
+                <div id="videoModal" class="video-modal">
+                    <div class="video-content">
+                        <span class="close-btn">&times;</span>
+                        <iframe id="videoIframe"
+                            width="560"
+                            height="315"
+                            src=""
+                            title="YouTube video player"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            <img src="images/Your_Brač_experience_awaits.jpeg" alt="Your Brač experience awaits">
+        </section>
+
+        <section id="statistics">
+            <div class="container">
+                <h2>Brač in Numbers</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>Beaches</h3>
+                        <p><span class="stat-number" data-target="100">100+</span></p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Highest Peak</h3>
+                        <p><span class="stat-number" data-target="778">778</span> m (Vidova Gora)</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Population</h3>
+                        <p><span class="stat-number" data-target="14000">~14,000</span></p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Area</h3>
+                        <p><span class="stat-number" data-target="395">395</span> km²</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="activities">
+            <h2>Popular Activities</h2>
+            <p>Experience the best of Brač with our carefully selected activities. From water sports to cultural tours, we offer something for everyone.</p>
+            <div class="activity-grid-home">
+                <div class="activity-card">
+                    <img src="images/cycling.jpeg" alt="Cycling on Brač">
+                    <h3>Cycling</h3>
+                    <p>Cycling is one of the most popular and accessible activities on Brač, offering something for everyone—from families and beginners to experienced cyclists.</p>
+                    <a href="activities.html" class="read-more">Read more</a>
+                </div>
+                <div class="activity-card">
+                    <img src="images/water_sports.jpeg" alt="Water sports on Brač">
+                    <h3>Water sports</h3>
+                    <p>Experience the thrill of windsurfing, kitesurfing, and more in Brač's crystal-clear sea</p>
+                    <a href="activities.html" class="read-more">Read more</a>
+                </div>
+                <div class="activity-card">
+                    <img src="images/island_adventures.jpeg" alt="Island adventures on Brač">
+                    <h3>Island adventures</h3>
+                    <p>Discover the hidden beauty of Brač with our guided hiking and cycling tours through picturesque landscapes.</p>
+                    <a href="activities.html" class="read-more">Read more</a>
+                </div>
+                <div class="activity-card">
+                    <img src="images/culinary_delights.jpeg" alt="Culinary delights on Brač">
+                    <h3>Culinary delights</h3>
+                    <p>Indulge in authentic Croatian cuisine and local wines with our exclusive culinary experiences.</p>
+                    <a href="activities.html" class="read-more">Read more</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Discover Brač</h2>
+            <div class="home-about">
+                <img src="images/about_discover_brac.jpeg" alt="About Discover Brač">
+                <div>
+                    <p>Discover Brač was born from a love for this beautiful island. We are a small, dedicated team committed to providing personalised and unforgettable tourism experiences, ensuring every visitor discovers the true essence of Brač.</p>
+                    <a href="about.html" class="learn-more">Learn more →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <h2>What Our Visitors Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p>"Discover Brač provided an incredible experience! Their attention to detail and passion for the island made our trip truly unforgettable."</p>
+                    <h4>Benjamin Wood</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"The team at Discover Brač went above and beyond to ensure we had the perfect holiday. We can't wait to return!"</p>
+                    <h4>Emma Thompson</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"From start to finish, Discover Brač delivered exceptional service. Their local knowledge and expertise made our trip truly special."</p>
+                    <h4>Oliver Hartman</h4>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="ready-to-discover">
+            <h2>Ready to Discover Brač?</h2>
+            <p>Start planning your perfect island adventure today. Contact us for personalized recommendations and bookings.</p>
+            <a href="contact.html" class="cta-button">Contact Us</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="local-attractions.html">Local Attractions</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            </ul>
+        </div>
+        <div class="project-info">
+            <div class="authors">
+                <h4>Autori projekta:</h4>
+                <p>Marin Miko Plastić, Patrik Crnčić, Dorian Jambrec, Luka Dražetić</p>
+            </div>
+            <div class="submission-date">
+                <p>Datum predaje: 7.6.2025.</p>
+            </div>
+            <div class="course-info">
+                <img src="images/foi-logo.png" alt="FOI Logo">
+                <p>Napredna sučelja web aplikacija</p>
+            </div>
+        </div>
+        <p>&copy; 2025 Discover Brač</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html> 
